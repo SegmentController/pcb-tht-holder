@@ -22,7 +22,6 @@ console.warn = (...arguments_: unknown[]) => {
 let current: { key: string; session: MeshSession } | undefined;
 const cancelled = new Set<number>();
 
-// eslint-disable-next-line unicorn/require-post-message-target-origin -- worker scope has no origin
 const post = (message: MeshWorkerResponse) => self.postMessage(message);
 
 self.addEventListener('message', async (event: MessageEvent<MeshWorkerRequest>) => {

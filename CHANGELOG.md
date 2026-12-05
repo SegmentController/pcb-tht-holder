@@ -1,5 +1,11 @@
 # Change log
 
+## [Unreleased]
+
+### Removed
+
+- `eslint-plugin-unicorn` and its rules; linting is the recommended JS/TS/Svelte sets, import sorting and the project's own rules
+
 ## [1.15.1] - 2026-10-16
 
 Performance release: faster start, faster Gerber import and a lighter mesh repair. No change to the file formats or the generated STL.

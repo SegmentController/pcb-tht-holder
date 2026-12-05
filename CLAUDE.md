@@ -130,10 +130,8 @@ See `components/mesh/Mesh3DScene.svelte` for the canonical example.
   there or it will not render
 - **Vite config**: ESM-native — `node:path`, `import.meta.dirname` (no `__dirname`), `package.json` imported with `with { type: 'json' }`
 - **Environment**: Production base path `/pcb-tht-holder`, dev empty string
-- **ESLint**: unicorn/all config, import sorting, no console/alert/debugger. Naming that trips
-  `unicorn/prevent-abbreviations`: loop variables are `index` (not `i`), `separatorIndex` (not `sepIndex`),
-  `length_` for a local that would clash with `.length`; single-statement `if`/`else` take no braces
-  (`curly: multi`); vector components `nx, ny, nz, ex, ey, ez, fx, fy, fz` are allowed
+- **ESLint**: recommended JS/TS/Svelte rules, import sorting, no console/alert/debugger; single-statement
+  `if`/`else` take no braces (`curly: multi`)
 - **Requirements**: Node >=24.0.0, npm >=11.0.0
 - **Svelte 5 rune syntax**: all components use `$props()`, `$state()`, `$derived()` — no `export let` props
 

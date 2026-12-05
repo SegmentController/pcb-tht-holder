@@ -29,7 +29,7 @@ to "verify" something (use `ts:check`, `test`, `lint:check`), and expect it to d
 (e.g. `docs/demo/CREDITS.md`) until the next release build.
 
 CI (`.github/workflows/ci-dev.yaml`, every non-`main` push): `npm ci`, then `format:check`, `lint:check`,
-`ts:check`, `test`, `build` on Node 24. A release bumps the version in `package.json` (the service worker cache name
+`ts:check`, `test`, `build` on Node 26. A release bumps the version in `package.json` (the service worker cache name
 and the header version come from it), moves `[Unreleased]` in `CHANGELOG.md` to a dated version and refreshes the
 README screenshots (`step*.png`, repo root) when the UI changed.
 
@@ -132,7 +132,7 @@ See `components/mesh/Mesh3DScene.svelte` for the canonical example.
 - **Environment**: Production base path `/pcb-tht-holder`, dev empty string
 - **ESLint**: recommended JS/TS/Svelte rules, import sorting, no console/alert/debugger; single-statement
   `if`/`else` take no braces (`curly: multi`)
-- **Requirements**: Node >=24.0.0, npm >=11.0.0
+- **Requirements**: Node >=26.0.0, npm >=11.0.0
 - **Svelte 5 rune syntax**: all components use `$props()`, `$state()`, `$derived()` — no `export let` props
 
 ## Keyboard Shortcuts

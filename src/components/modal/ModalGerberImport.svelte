@@ -141,9 +141,9 @@
 							</table>
 						{/if}
 					</div>
-					<Checkbox bind:checked={addLegs}
-						>Add support legs ({legs.length}), clear of parts and holes</Checkbox
-					>
+					<Checkbox bind:checked={addLegs}>
+						Add support legs ({legs.length}), clear of parts and holes
+					</Checkbox>
 					<div class="grid grid-cols-2 gap-4">
 						<div>
 							<Label class="mb-2" for="groupDistance">Group holes closer than (mm)</Label>

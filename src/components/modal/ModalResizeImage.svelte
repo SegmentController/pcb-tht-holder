@@ -39,11 +39,11 @@
 	>
 		<div class="text-center">
 			<div class="flex flex-col items-center gap-4 mb-6">
-				<Label class="text-sm whitespace-nowrap"
-					>New size: <span class="font-semibold"
-						>{recentWidth} x {Math.round((height / width) * recentWidth)}px</span
-					></Label
-				>
+				<Label class="text-sm whitespace-nowrap">
+					New size: <span class="font-semibold">
+						{recentWidth} x {Math.round((height / width) * recentWidth)}px
+					</span>
+				</Label>
 				<Range id="resize" max={maxWidth} min={minWidth} step={64} bind:value={recentWidth} />
 			</div>
 			<Button class="me-2" color="green" onclick={() => resolve(true)}>Resize</Button>

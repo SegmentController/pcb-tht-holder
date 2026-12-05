@@ -360,9 +360,9 @@
 		onFileUpload(imgData, filename.slice(0, Math.max(0, filename.lastIndexOf('.'))), true, false)}
 	title="Drop your Gerber package, a PCB photo or a project file"
 >
-	<strong class="font-bold text-gray-900"
-		>Drag and drop a Gerber package (gerbers.zip, or .drl + outline files)</strong
-	>
+	<strong class="font-bold text-gray-900">
+		Drag and drop a Gerber package (gerbers.zip, or .drl + outline files)
+	</strong>
 	to place the THT holes at exact positions, no photo needed. An image file (png, jpg) begins a new project
 	from a photo, a .tht3d file restores a previously saved project.
 </Dropzone>

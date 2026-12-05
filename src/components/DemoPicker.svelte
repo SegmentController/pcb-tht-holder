@@ -48,8 +48,9 @@
 					{#if demo.gerbers}
 						<span
 							class="ms-1 rounded-full bg-green-100 px-2 py-0.5 align-middle text-xs font-medium text-green-800"
-							>Gerber</span
 						>
+							Gerber
+						</span>
 					{/if}
 				</h3>
 				<p class="mb-1 text-sm text-gray-500">{demo.size}</p>
@@ -57,9 +58,9 @@
 				<p class="mb-3 text-xs text-gray-500">
 					Design by
 					{#if demo.sourceUrl}
-						<a class="underline" href={demo.sourceUrl} rel="noopener noreferrer" target="_blank"
-							>{demo.author}</a
-						>
+						<a class="underline" href={demo.sourceUrl} rel="noopener noreferrer" target="_blank">
+							{demo.author}
+						</a>
 					{:else}
 						{demo.author}
 					{/if}{demo.licence ? `, ${demo.licence}` : ''}

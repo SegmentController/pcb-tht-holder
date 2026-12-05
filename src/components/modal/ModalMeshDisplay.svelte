@@ -139,8 +139,9 @@
 			</span>
 
 			{#if errorMessage}
-				<span class="text-red-500 text-xl">Error '{errorMessage}' occured while rendering mesh</span
-				>
+				<span class="text-red-500 text-xl">
+					Error '{errorMessage}' occured while rendering mesh
+				</span>
 			{:else if shownMesh && !pendingProgress}
 				{formatMm(shownMesh.dimensions.width)} x
 				{formatMm(shownMesh.dimensions.height)} x
@@ -150,9 +151,9 @@
 			{:else if pendingKind && pendingProgress}
 				<div class="flex items-center gap-2">
 					<span class="text-sm">{KIND_LABELS[pendingKind]}</span>
-					<span class="text-sm text-gray-500"
-						>{Math.round((pendingProgress.current / pendingProgress.total) * 100)}%</span
-					>
+					<span class="text-sm text-gray-500">
+						{Math.round((pendingProgress.current / pendingProgress.total) * 100)}%
+					</span>
 					<div
 						class="flex-1 bg-gray-200 rounded h-2 min-w-48"
 						aria-label={KIND_LABELS[pendingKind]}
@@ -182,12 +183,12 @@
 			<div class="flex flex-col gap-2">
 				<div class="flex justify-start items-center gap-4">
 					<Toggle id="wireframe" size="large" bind:checked={isWireframe}>Wireframe</Toggle>
-					<Toggle id="hollow" disabled={!meshes.main} size="large" bind:checked={isHollow}
-						>Hollow</Toggle
-					>
-					<Toggle id="positive" disabled={!meshes.main} size="large" bind:checked={showPositive}
-						>PCB</Toggle
-					>
+					<Toggle id="hollow" disabled={!meshes.main} size="large" bind:checked={isHollow}>
+						Hollow
+					</Toggle>
+					<Toggle id="positive" disabled={!meshes.main} size="large" bind:checked={showPositive}>
+						PCB
+					</Toggle>
 				</div>
 				{#if showPositive}
 					<div class="flex items-center gap-2 ml-2">
@@ -198,13 +199,13 @@
 				{/if}
 			</div>
 			<div class="flex justify-end">
-				<Toggle id="dateInFilename" class="mr-4" size="small" bind:checked={$useDateInFilename}
-					>Date</Toggle
-				>
+				<Toggle id="dateInFilename" class="mr-4" size="small" bind:checked={$useDateInFilename}>
+					Date
+				</Toggle>
 				<Button color="primary" disabled={!activeMesh} onclick={downloadStlFile}>
 					<Icon class="inline-flex mr-2" icon="mdi:download" width={24} />
-					Download STL</Button
-				>
+					Download STL
+				</Button>
 				<Button class="ml-2" color="alternative" onclick={resolve}>Close</Button>
 			</div>
 		</div>

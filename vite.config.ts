@@ -125,6 +125,8 @@ export default defineConfig({
 	test: {
 		environment: 'node',
 		include: ['src/**/*.test.ts'],
+		// Node's own `localStorage` global warns on access without a backing file; tests run without it
+		execArgv: ['--no-experimental-webstorage'],
 		// Persist transformed modules between runs (three / three-bvh-csg dominate the transform time)
 		fsModuleCache: true,
 		// three-bvh-csg's UMD `main` would `require('three')`: a deprecated second copy (three.cjs) and a

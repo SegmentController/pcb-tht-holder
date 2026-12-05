@@ -1,5 +1,21 @@
 # Change log
 
+## [Unreleased]
+
+## [1.16.0] - 2026-12-05
+
+Maintenance release: Node.js 26, updated dependencies and a leaner lint setup. No new features and no change to the file formats.
+
+### Changed
+
+- **Node.js requirement increased to >=26.0.0** (previously >=24.0.0); CI runs on Node 26. Tests run with `--no-experimental-webstorage`, so Node's own `localStorage` global does not warn
+- Runtime dependencies updated: `three` 0.187, `three-bvh-csg` 0.0.19, `@threlte/core` 8.7, `@threlte/extras` 9.23, `konva` 10.13, `svelte` 5.60, `@iconify/svelte` 5.2.5
+- Tooling updated: Vite 8.4, Vitest 5.1, ESLint 10.16, Prettier 3.10 (with `prettier-plugin-svelte` 4.2, markup reformatted accordingly), Tailwind CSS 4.3.5, `svelte-check` 4.7.9 and related packages
+
+### Removed
+
+- `eslint-plugin-unicorn` and its rules; linting is the recommended JS/TS/Svelte sets, import sorting and the project's own rules
+
 ## [1.15.1] - 2026-10-16
 
 Performance release: faster start, faster Gerber import and a lighter mesh repair. No change to the file formats or the generated STL.

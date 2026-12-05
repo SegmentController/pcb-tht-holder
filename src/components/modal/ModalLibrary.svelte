@@ -56,9 +56,9 @@
 				<Button onclick={loadDefaultsToLibrary}>Load defaults</Button>
 				<Button onclick={importLibrary}>Import</Button>
 				<Button disabled={$libraryStore.length === 0} onclick={exportLibrary}>Export</Button>
-				<Button color="red" disabled={$libraryStore.length === 0} onclick={clearLibrary}
-					>Clear</Button
-				>
+				<Button color="red" disabled={$libraryStore.length === 0} onclick={clearLibrary}>
+					Clear
+				</Button>
 			</ButtonGroup>
 		</div>
 		<div class="grid grid-cols-3 gap-2 pt-4">

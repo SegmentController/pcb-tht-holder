@@ -583,14 +583,16 @@
 			<span
 				class="ms-4 self-center whitespace-nowrap rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-800"
 				title="Picture and holes come from Gerber files: exact millimetres, no photo scale"
-				>Gerber layout · exact size</span
 			>
+				Gerber layout · exact size
+			</span>
 		{:else}
 			<span
 				class="ms-4 self-center whitespace-nowrap rounded-full bg-blue-100 px-3 py-1 text-xs font-medium text-blue-800"
 				title="Photo overlay at 25 % opacity, stretched to the panel size of the project settings"
-				>Photo overlay · scale from settings</span
 			>
+				Photo overlay · scale from settings
+			</span>
 		{/if}
 	</div>
 	<!-- justify-center-safe: centered while it fits, scrollable from the left edge once wider than the viewport -->

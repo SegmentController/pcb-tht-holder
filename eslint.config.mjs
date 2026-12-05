@@ -4,7 +4,6 @@ import typescriptEslint from '@typescript-eslint/eslint-plugin';
 import tsParser from '@typescript-eslint/parser';
 import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import svelte from 'eslint-plugin-svelte';
-import unicorn from 'eslint-plugin-unicorn';
 import globals from 'globals';
 import parser from 'svelte-eslint-parser';
 
@@ -35,7 +34,6 @@ export default [
 	},
 	...compat.extends('eslint:recommended', 'plugin:@typescript-eslint/recommended', 'prettier'),
 	...svelte.configs.recommended,
-	unicorn.configs.all,
 	{
 		plugins: {
 			'@typescript-eslint': typescriptEslint,
@@ -64,22 +62,9 @@ export default [
 			'svelte/require-each-key': 'off',
 			'svelte/sort-attributes': 'error',
 			'svelte/prefer-const': 'error',
-			'unicorn/filename-case': 'off',
-			'unicorn/prefer-global-this': 'off',
 			'no-alert': 'error',
 			'no-console': 'error',
 			'no-debugger': 'error'
-		}
-	},
-	{
-		files: ['**/*.test.ts'],
-
-		rules: {
-			'unicorn/prevent-abbreviations': 'off',
-			'unicorn/consistent-function-scoping': 'off',
-			'unicorn/no-null': 'off',
-			// toastStore.push / modalStore.push are not Array#push; merging calls changes semantics
-			'unicorn/prefer-single-call': 'off'
 		}
 	},
 	{

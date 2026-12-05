@@ -196,7 +196,7 @@ Use a PLA printer to save time and money. Practice shows that it is enough to pr
 
 ### Requirements
 
-- Node.js >= 24.0.0
+- Node.js >= 26.0.0
 - npm >= 11.0.0
 
 ### Local Development

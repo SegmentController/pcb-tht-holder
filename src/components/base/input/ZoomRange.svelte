@@ -52,7 +52,9 @@
 		onclick={() => {
 			value = ZOOM_DEFAULT;
 		}}
-		title="Reset zoom">Zoom: <span class="font-semibold">{value}</span>%</Label
+		title="Reset zoom"
 	>
+		Zoom: <span class="font-semibold">{value}</span>%
+	</Label>
 	<Range id="imageZoom" {max} {min} {step} bind:value />
 </div>

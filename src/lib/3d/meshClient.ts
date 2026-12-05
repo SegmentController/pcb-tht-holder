@@ -75,7 +75,6 @@ const getWorker = (): Worker | undefined => {
 	if (!worker)
 		try {
 			// Vite only recognizes this exact `new URL('./...', import.meta.url)` form as a worker entry
-			// eslint-disable-next-line unicorn/relative-url-style
 			worker = new Worker(new URL('./mesh.worker.ts', import.meta.url), { type: 'module' });
 			worker.addEventListener('message', handleMessage);
 			worker.addEventListener('error', () => {
@@ -165,7 +164,6 @@ export const createMeshClient = (project: RenderableProject): MeshClient => {
 			return new Promise<MeshResult>((resolve, reject) => {
 				pending.set(id, { resolve, reject, onProgress });
 				const request: MeshWorkerRequest = { type: 'generate', id, kind, key, project };
-				// eslint-disable-next-line unicorn/require-post-message-target-origin -- Worker has no origin
 				activeWorker.postMessage(request);
 			})
 				.catch((error) => {
@@ -183,7 +181,6 @@ export const createMeshClient = (project: RenderableProject): MeshClient => {
 			threadClient?.dispose();
 			for (const id of ownIds) {
 				const request: MeshWorkerRequest = { type: 'cancel', id };
-				// eslint-disable-next-line unicorn/require-post-message-target-origin -- Worker has no origin
 				worker?.postMessage(request);
 				pending.get(id)?.reject(new MeshClientCancelledError());
 				pending.delete(id);
